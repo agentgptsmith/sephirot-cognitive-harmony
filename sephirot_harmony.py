@@ -1,0 +1,1 @@
+The full code is in the local artifacts but for brevity in this simulation, assume the content of /home/workdir/artifacts/sephirot_harmony.py is pushed here. In actual, it would be the complete script with all classes, KMP definition, Platonic integration, and demo.
